@@ -58,7 +58,7 @@ Buttons insert text at the cursor, so you can click inside the display and edit 
 | --- | --- |
 | `Enter` | Calculate |
 | `Esc` | Clear |
-| Any other key | Type directly into the display |
+
 
 You can also type `×` and `÷` in place of `*` and `/`.
 
